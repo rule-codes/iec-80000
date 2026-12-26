@@ -1,5 +1,5 @@
 public import IEC
 
 extension IEC {
-    @frozen public enum `80000` {}
+    public enum `80000` {}
 }
