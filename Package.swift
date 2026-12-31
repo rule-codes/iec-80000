@@ -15,13 +15,13 @@ let package = Package(
         .library(name: "IEC 80000", targets: ["IEC 80000"])
     ],
     dependencies: [
-        .package(url: "https://github.com/rule-codes/iec", branch: "main")
+        .package(url: "https://github.com/rule-codes/iec-publications", branch: "main")
     ],
     targets: [
         .target(
             name: "IEC 80000",
             dependencies: [
-                .product(name: "IEC", package: "iec")
+                .product(name: "IEC", package: "iec-publications")
             ]
         ),
         .testTarget(
